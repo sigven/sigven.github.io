@@ -4,3 +4,5 @@
 .Ruserdata
 resources
 .Rproj.user
+public
+.hugo_build.lock
